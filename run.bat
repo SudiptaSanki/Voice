@@ -1,0 +1,3 @@
+@echo off
+echo Starting Voice reading room...
+start "" cmd /k "npm run dev"
